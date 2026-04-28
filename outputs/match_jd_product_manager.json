@@ -1,0 +1,208 @@
+{
+  "job_description": "Job Title: Product Manager  Growth\nCompany: EdTech Scale-up\nLocation: Delhi NCR, India\n\nAbout the Role:\nLead the growth and monetization product strategy for our EdTech platform\nwith 5M+ learners. Own the full product lifecycle from ideation to launch.\n\nResponsibilities:\n- Define product roadmap and OKRs aligned with business goals\n- Write detailed PRDs and user stories\n- Drive A/B testing and data-driven feature decisions\n- Work cross-functionally with engineering, design, and marketing\n\nMust-H...",
+  "requirements": {
+    "min_experience": 0,
+    "required_skills": [
+      "Sql",
+      "Figma",
+      "Jira",
+      "Agile",
+      "Scrum"
+    ]
+  },
+  "top_matches": [
+    {
+      "candidate_name": "Priya Mishra",
+      "resume_path": "C:\\Users\\hp\\OneDrive\\Desktop\\rag_profile_matching\\resumes\\priya_mishra_010.pdf",
+      "match_score": 91.7,
+      "matched_skills": [
+        "Sql",
+        "Figma",
+        "Jira",
+        "Agile",
+        "Scrum"
+      ],
+      "all_candidate_skills": [
+        "Typescript",
+        "Go",
+        "Node.Js",
+        "Sql",
+        "Kubernetes",
+        "Figma",
+        "Jira",
+        "Agile",
+        "Scrum",
+        "Ci/Cd"
+      ],
+      "relevant_excerpts": [
+        "TECHNICAL SKILLS\nCore Skills: PRDs | Scrum | Figma | SQL | Product Roadmap | A/B Testing | Go-to-Market Strategy | Agile | User Stories |\nJIRA | Kubernetes | Node.js | TypeScript",
+        "27) Led development of dashboards improving accuracy by 56%.\n(cid:127) Collaborated with cross-functional teams to deliver product features on time.\n(cid:127) Mentored 1 junior engineers and conducted",
+        "WORK EXPERIENCE\nSenior PM \u2014 Razorpay\n2022\u20132024\n(cid:127) Led development of APIs improving throughput by 41%.\n(cid:127) Collaborated with cross-functional teams to deliver automation workflows on time"
+      ],
+      "sections_matched": [
+        "general",
+        "technical skills",
+        "work experience"
+      ],
+      "experience_years": 7,
+      "education": "MBA in Electronics",
+      "reasoning": "Strong semantic relevance to job description | Covers 5/5 required skills | Relevant work experience section found",
+      "_debug": {
+        "semantic_score": 0.8173,
+        "bm25_score": 1.0,
+        "hybrid_score": 0.8721,
+        "skill_coverage": 1.0,
+        "exp_bonus": 1.0
+      }
+    },
+    {
+      "candidate_name": "Robert Jones",
+      "resume_path": "C:\\Users\\hp\\OneDrive\\Desktop\\rag_profile_matching\\resumes\\robert_jones_026.pdf",
+      "match_score": 76.4,
+      "matched_skills": [
+        "Sql",
+        "Figma",
+        "Agile",
+        "Scrum"
+      ],
+      "all_candidate_skills": [
+        "Typescript",
+        "Go",
+        "Angular",
+        "Sql",
+        "Figma",
+        "Agile",
+        "Scrum"
+      ],
+      "relevant_excerpts": [
+        "TECHNICAL SKILLS\nCore Skills: Customer Research | Scrum | SQL | KPIs | Figma | OKRs | A/B Testing | Agile | Go-to-Market Strategy | PRDs |\nREST APIs | Angular | TypeScript",
+        "PROJECTS\nIoT Dashboard\nBuilt using REST APIs, A/B Testing, OKRs. Achieved 89% accuracy / 67% performance gain.\nResume Parser\nBuilt using Customer Research, OKRs, Scrum. Achieved 90% accuracy / 35% per",
+        "Robert Jones\nrobert.jones1@email.com | +91 9968320384 | Bangalore | linkedin.com/in/robertjones | github.com/robert42\nPROFESSIONAL SUMMARY\nResults-driven Product Lead with 3 years of experience specia"
+      ],
+      "sections_matched": [
+        "general",
+        "projects",
+        "technical skills"
+      ],
+      "experience_years": 3,
+      "education": "MBA in Mathematics",
+      "reasoning": "Strong semantic relevance to job description | Covers 4/5 required skills",
+      "_debug": {
+        "semantic_score": 0.7227,
+        "bm25_score": 0.6909,
+        "hybrid_score": 0.7132,
+        "skill_coverage": 0.8,
+        "exp_bonus": 1.0
+      }
+    },
+    {
+      "candidate_name": "Robert Sharma",
+      "resume_path": "C:\\Users\\hp\\OneDrive\\Desktop\\rag_profile_matching\\resumes\\robert_sharma_012.pdf",
+      "match_score": 71.4,
+      "matched_skills": [
+        "Sql",
+        "Figma",
+        "Jira"
+      ],
+      "all_candidate_skills": [
+        "Java",
+        "Go",
+        "Sql",
+        "Ios",
+        "Figma",
+        "Jira"
+      ],
+      "relevant_excerpts": [
+        "TECHNICAL SKILLS\nCore Skills: Stakeholder Management | Go-to-Market Strategy | Figma | User Stories | Data Analysis | SQL | OKRs | KPIs |\nJIRA | Customer Research | iOS | Play Store | Java",
+        "Robert Sharma\nrobert.sharma12@email.com | +91 7964139045 | Kolkata | linkedin.com/in/robertsharma | github.com/robert98\nPROFESSIONAL SUMMARY\nResults-driven Associate PM with 3 years of experience spec"
+      ],
+      "sections_matched": [
+        "general",
+        "technical skills"
+      ],
+      "experience_years": 3,
+      "education": "B.Sc in Electronics",
+      "reasoning": "Strong semantic relevance to job description | Partial skill match: Sql, Figma, Jira",
+      "_debug": {
+        "semantic_score": 0.7179,
+        "bm25_score": 0.7024,
+        "hybrid_score": 0.7132,
+        "skill_coverage": 0.6,
+        "exp_bonus": 1.0
+      }
+    },
+    {
+      "candidate_name": "Riya Smith",
+      "resume_path": "C:\\Users\\hp\\OneDrive\\Desktop\\rag_profile_matching\\resumes\\riya_smith_032.pdf",
+      "match_score": 66.2,
+      "matched_skills": [
+        "Sql"
+      ],
+      "all_candidate_skills": [
+        "Java",
+        "Go",
+        "Kotlin",
+        "Sql",
+        "Flutter"
+      ],
+      "relevant_excerpts": [
+        "TECHNICAL SKILLS\nCore Skills: Stakeholder Management | OKRs | KPIs | Customer Research | Go-to-Market Strategy | Product Roadmap |\nData Analysis | PRDs | User Stories | SQL | Kotlin | Java | Flutter",
+        "Riya Smith\nriya.smith3@email.com | +91 8207053416 | Mumbai | linkedin.com/in/riyasmith | github.com/riya63\nPROFESSIONAL SUMMARY\nResults-driven Senior PM with 9 years of experience specializing in Stak",
+        "PROJECTS\nE-Commerce Platform\nBuilt using Product Roadmap, PRDs, Flutter. Achieved 93% accuracy / 79% performance gain.\nIoT Dashboard\nBuilt using Flutter, Java, Go-to-Market Strategy. Achieved 89% accu"
+      ],
+      "sections_matched": [
+        "general",
+        "projects",
+        "technical skills"
+      ],
+      "experience_years": 9,
+      "education": "riya.smith3@email.com | +91 8207053416 | Mumbai | linkedin.com/in/riyasmith | github.com/riya63",
+      "reasoning": "Strong semantic relevance to job description | Partial skill match: Sql",
+      "_debug": {
+        "semantic_score": 0.7574,
+        "bm25_score": 0.8571,
+        "hybrid_score": 0.7873,
+        "skill_coverage": 0.2,
+        "exp_bonus": 1.0
+      }
+    },
+    {
+      "candidate_name": "Jennifer Verma",
+      "resume_path": "C:\\Users\\hp\\OneDrive\\Desktop\\rag_profile_matching\\resumes\\jennifer_verma_005.pdf",
+      "match_score": 55.1,
+      "matched_skills": [
+        "Scrum"
+      ],
+      "all_candidate_skills": [
+        "Java",
+        "Kotlin",
+        "Swift",
+        "React",
+        "Flutter",
+        "React Native",
+        "Firebase",
+        "Scrum"
+      ],
+      "relevant_excerpts": [
+        "TECHNICAL SKILLS\nCore Skills: SQLite | App Store | Flutter | React Native | Kotlin | Swift | Firebase | REST APIs | Dart | Java | A/B Testing |\nProduct Roadmap | Scrum",
+        "EDUCATION\nB.Tech in Data Science\nGeorgia Tech | 2013"
+      ],
+      "sections_matched": [
+        "education",
+        "technical skills"
+      ],
+      "experience_years": 10,
+      "education": "jennifer.verma10@email.com | +91 8452082132 | Mumbai | linkedin.com/in/jenniferverma | github.com/jennifer16",
+      "reasoning": "Moderate semantic match to job description | Partial skill match: Scrum",
+      "_debug": {
+        "semantic_score": 0.6702,
+        "bm25_score": 0.4902,
+        "hybrid_score": 0.6162,
+        "skill_coverage": 0.2,
+        "exp_bonus": 1.0
+      }
+    }
+  ],
+  "retrieval_latency_s": 0.033,
+  "total_candidates_in_db": 307
+}

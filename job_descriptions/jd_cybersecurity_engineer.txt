@@ -1,0 +1,28 @@
+Job Title: Security Engineer (AppSec + CloudSec)
+Company: SecureNet Technologies
+Location: Bangalore, India (On-site)
+
+About the Role:
+Join our security team to protect cloud infrastructure and applications
+handling sensitive financial data for 10M+ users.
+
+Responsibilities:
+- Conduct penetration testing and vulnerability assessments
+- Implement SIEM solutions and incident response procedures
+- Perform security code reviews and threat modeling
+- Ensure compliance with ISO 27001 and SOC 2
+
+Must-Have Requirements:
+- 3+ years in cybersecurity or information security
+- Proficiency in penetration testing (Metasploit, Burp Suite)
+- Strong knowledge of OWASP Top 10
+- Experience with network security and firewalls
+- Scripting in Python or Bash
+
+Nice to Have:
+- CEH, CISSP, or CompTIA Security+ certification
+- Cloud security experience (AWS Security Hub, GCP Security Command Center)
+- Knowledge of cryptography
+
+Education:
+- B.Tech in CS/IT or relevant security certifications

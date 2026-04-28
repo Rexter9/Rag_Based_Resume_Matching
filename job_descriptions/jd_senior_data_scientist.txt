@@ -1,0 +1,28 @@
+Job Title: Senior Data Scientist
+Company: AnalyticsCo Pvt Ltd
+Location: Bangalore, India (Hybrid)
+
+About the Role:
+We are looking for a Senior Data Scientist to lead our ML initiatives and build
+production-grade models that power our recommendation and fraud detection systems.
+
+Responsibilities:
+- Design and implement machine learning models (classification, regression, NLP)
+- Lead end-to-end ML pipelines from data ingestion to model deployment
+- Collaborate with product and engineering teams
+- Mentor junior data scientists
+
+Must-Have Requirements:
+- 5+ years of experience in Data Science or ML Engineering
+- Strong proficiency in Python and Scikit-learn
+- Experience with Deep Learning frameworks: TensorFlow or PyTorch
+- Hands-on experience with NLP and feature engineering
+- SQL proficiency and experience with large datasets
+
+Nice to Have:
+- Experience with MLOps tools (MLflow, Kubeflow)
+- Knowledge of Spark or distributed computing
+- Publications or open-source contributions
+
+Education:
+- B.Tech / M.Tech / M.S. in Computer Science, Statistics, or related field

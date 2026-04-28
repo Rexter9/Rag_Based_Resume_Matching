@@ -1,0 +1,240 @@
+{
+  "job_description": "Job Title: DevOps / Platform Engineer\nCompany: CloudFirst Solutions\nLocation: Hyderabad, India (Remote)\n\nAbout the Role:\nWe need an experienced DevOps Engineer to automate our infrastructure,\nstreamline CI/CD pipelines, and ensure high availability of our services.\n\nResponsibilities:\n- Design and maintain Kubernetes clusters and Helm charts\n- Build and optimize CI/CD pipelines using Jenkins and ArgoCD\n- Implement infrastructure as code using Terraform\n- Monitor systems with Prometheus and Grafan...",
+  "requirements": {
+    "min_experience": 0,
+    "required_skills": [
+      "Python",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Ansible",
+      "Jenkins",
+      "Bash",
+      "Aws",
+      "Gcp",
+      "Devops",
+      "Ci/Cd"
+    ]
+  },
+  "top_matches": [
+    {
+      "candidate_name": "Simran Kumar",
+      "resume_path": "C:\\Users\\hp\\OneDrive\\Desktop\\rag_profile_matching\\resumes\\simran_kumar_023.pdf",
+      "match_score": 75.8,
+      "matched_skills": [
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "Bash",
+        "Aws",
+        "Ci/Cd"
+      ],
+      "all_candidate_skills": [
+        "Java",
+        "Fastapi",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "Linux",
+        "Bash",
+        "Aws",
+        "Ci/Cd"
+      ],
+      "relevant_excerpts": [
+        "TECHNICAL SKILLS\nCore Skills: Terraform | CI/CD | Helm | Grafana | ArgoCD | Bash | Linux | GitOps | Monitoring | Prometheus | RabbitMQ |\nFastAPI | Docker",
+        "PROJECTS\nKubernetes Operator\nBuilt using Bash, Prometheus, GitOps. Achieved 93% accuracy / 29% performance gain.\nE-Commerce Platform\nBuilt using Terraform, GitOps, CI/CD. Achieved 97% accuracy / 77% p",
+        "Simran Kumar\nsimran.kumar19@email.com | +91 7838735856 | Delhi | linkedin.com/in/simrankumar | github.com/simran87\nPROFESSIONAL SUMMARY\nResults-driven Cloud Engineer with 2 years of experience special"
+      ],
+      "sections_matched": [
+        "general",
+        "projects",
+        "technical skills"
+      ],
+      "experience_years": 2,
+      "education": "B.Com + MBA in Data Science",
+      "reasoning": "Strong semantic relevance to job description | Partial skill match: Docker, Kubernetes, Terraform",
+      "_debug": {
+        "semantic_score": 0.7171,
+        "bm25_score": 1.0,
+        "hybrid_score": 0.802,
+        "skill_coverage": 0.5455,
+        "exp_bonus": 1.0
+      }
+    },
+    {
+      "candidate_name": "Jennifer Mishra",
+      "resume_path": "C:\\Users\\hp\\OneDrive\\Desktop\\rag_profile_matching\\resumes\\jennifer_mishra_002.pdf",
+      "match_score": 73.9,
+      "matched_skills": [
+        "Kubernetes",
+        "Ansible",
+        "Jenkins",
+        "Bash",
+        "Aws",
+        "Gcp",
+        "Devops",
+        "Ci/Cd"
+      ],
+      "all_candidate_skills": [
+        "Postgresql",
+        "Kubernetes",
+        "Ansible",
+        "Jenkins",
+        "Linux",
+        "Bash",
+        "Aws",
+        "Gcp",
+        "Devops",
+        "Ci/Cd"
+      ],
+      "relevant_excerpts": [
+        "TECHNICAL SKILLS\nCore Skills: Kubernetes | GCP | Vault | Bash | Monitoring | Jenkins | GitOps | Ansible | Linux | CI/CD | AWS | PostgreSQL |\nKubernetes",
+        "WORK EXPERIENCE\nPlatform Engineer \u2014 Oracle\n2021\u20132024\n(cid:127) Led development of mobile features improving user retention by 52%.\n(cid:127) Collaborated with cross-functional teams to deliver securit"
+      ],
+      "sections_matched": [
+        "technical skills",
+        "work experience"
+      ],
+      "experience_years": 5,
+      "education": "B.Sc in Information Technology",
+      "reasoning": "Moderate semantic match to job description | Covers 8/11 required skills | Relevant work experience section found",
+      "_debug": {
+        "semantic_score": 0.6734,
+        "bm25_score": 0.7738,
+        "hybrid_score": 0.7035,
+        "skill_coverage": 0.7273,
+        "exp_bonus": 1.0
+      }
+    },
+    {
+      "candidate_name": "Sahil Gupta",
+      "resume_path": "C:\\Users\\hp\\OneDrive\\Desktop\\rag_profile_matching\\resumes\\sahil_gupta_017.pdf",
+      "match_score": 67.1,
+      "matched_skills": [
+        "Kubernetes",
+        "Jenkins",
+        "Bash",
+        "Aws",
+        "Gcp",
+        "Devops"
+      ],
+      "all_candidate_skills": [
+        "Kubernetes",
+        "Jenkins",
+        "Bash",
+        "Aws",
+        "Gcp",
+        "Pytorch",
+        "Devops"
+      ],
+      "relevant_excerpts": [
+        "TECHNICAL SKILLS\nCore Skills: Helm | Nginx | Jenkins | GCP | Grafana | Bash | GitOps | ArgoCD | Prometheus | Vault | Feature Engineering |\nData Visualization | PyTorch",
+        "Sahil Gupta\nsahil.gupta11@email.com | +91 8997160140 | Ahmedabad | linkedin.com/in/sahilgupta | github.com/sahil97\nPROFESSIONAL SUMMARY\nResults-driven DevOps Engineer with 3 years of experience specia"
+      ],
+      "sections_matched": [
+        "general",
+        "technical skills"
+      ],
+      "experience_years": 3,
+      "education": "B.Com + MBA in Electronics",
+      "reasoning": "Moderate semantic match to job description | Partial skill match: Kubernetes, Jenkins, Bash",
+      "_debug": {
+        "semantic_score": 0.6459,
+        "bm25_score": 0.7204,
+        "hybrid_score": 0.6682,
+        "skill_coverage": 0.5455,
+        "exp_bonus": 1.0
+      }
+    },
+    {
+      "candidate_name": "Arjun Garcia",
+      "resume_path": "C:\\Users\\hp\\OneDrive\\Desktop\\rag_profile_matching\\resumes\\arjun_garcia_018.pdf",
+      "match_score": 67.0,
+      "matched_skills": [
+        "Python",
+        "Terraform",
+        "Ansible",
+        "Jenkins",
+        "Bash",
+        "Aws",
+        "Devops"
+      ],
+      "all_candidate_skills": [
+        "Python",
+        "Sql",
+        "Terraform",
+        "Ansible",
+        "Jenkins",
+        "Linux",
+        "Bash",
+        "Aws",
+        "Azure",
+        "Devops"
+      ],
+      "relevant_excerpts": [
+        "Arjun Garcia\narjun.garcia83@email.com | +91 7129150492 | Noida | linkedin.com/in/arjungarcia | github.com/arjun14\nPROFESSIONAL SUMMARY\nResults-driven DevOps Engineer with 9 years of experience special",
+        "TECHNICAL SKILLS\nCore Skills: Python | Jenkins | Terraform | Linux | Bash | Vault | AWS | GitOps | Ansible | Monitoring | SQL | User Stories |\nPRDs"
+      ],
+      "sections_matched": [
+        "general",
+        "technical skills"
+      ],
+      "experience_years": 9,
+      "education": "B.Sc in Software Engineering",
+      "reasoning": "Moderate semantic match to job description | Covers 7/11 required skills",
+      "_debug": {
+        "semantic_score": 0.6489,
+        "bm25_score": 0.5948,
+        "hybrid_score": 0.6327,
+        "skill_coverage": 0.6364,
+        "exp_bonus": 1.0
+      }
+    },
+    {
+      "candidate_name": "Aditya Reddy",
+      "resume_path": "C:\\Users\\hp\\OneDrive\\Desktop\\rag_profile_matching\\resumes\\aditya_reddy_022.pdf",
+      "match_score": 66.5,
+      "matched_skills": [
+        "Python",
+        "Docker",
+        "Kubernetes",
+        "Jenkins",
+        "Aws",
+        "Gcp",
+        "Devops"
+      ],
+      "all_candidate_skills": [
+        "Python",
+        "Sql",
+        "Docker",
+        "Kubernetes",
+        "Jenkins",
+        "Aws",
+        "Gcp",
+        "Machine Learning",
+        "Scrum",
+        "Devops"
+      ],
+      "relevant_excerpts": [
+        "WORK EXPERIENCE\nDevOps Engineer \u2014 Swiggy\n2022\u20132024\n(cid:127) Led development of APIs improving latency by 35%.\n(cid:127) Collaborated with cross-functional teams to deliver data models on time.\n(cid:1",
+        "TECHNICAL SKILLS\nCore Skills: Jenkins | Monitoring | GitOps | GCP | Python | Kubernetes | AWS | Helm | Docker | Prometheus | Feature\nEngineering | Machine Learning | SQL"
+      ],
+      "sections_matched": [
+        "technical skills",
+        "work experience"
+      ],
+      "experience_years": 2,
+      "education": "MBA in Mathematics",
+      "reasoning": "Moderate semantic match to job description | Covers 7/11 required skills | Relevant work experience section found",
+      "_debug": {
+        "semantic_score": 0.6343,
+        "bm25_score": 0.6301,
+        "hybrid_score": 0.6249,
+        "skill_coverage": 0.6364,
+        "exp_bonus": 1.0
+      }
+    }
+  ],
+  "retrieval_latency_s": 0.036,
+  "total_candidates_in_db": 307
+}

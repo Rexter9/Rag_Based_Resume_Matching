@@ -1,0 +1,197 @@
+{
+  "job_description": "Job Title: Senior Data Scientist\nCompany: AnalyticsCo Pvt Ltd\nLocation: Bangalore, India (Hybrid)\n\nAbout the Role:\nWe are looking for a Senior Data Scientist to lead our ML initiatives and build\nproduction-grade models that power our recommendation and fraud detection systems.\n\nResponsibilities:\n- Design and implement machine learning models (classification, regression, NLP)\n- Lead end-to-end ML pipelines from data ingestion to model deployment\n- Collaborate with product and engineering teams\n- ...",
+  "requirements": {
+    "min_experience": 5,
+    "required_skills": [
+      "Python",
+      "Sql",
+      "Machine Learning",
+      "Deep Learning",
+      "Nlp",
+      "Tensorflow",
+      "Pytorch",
+      "Scikit-Learn",
+      "Spark",
+      "Mlops"
+    ]
+  },
+  "top_matches": [
+    {
+      "candidate_name": "Arjun Bose",
+      "resume_path": "/home/claude/rag_profile_matching/resumes/arjun_bose_020.pdf",
+      "match_score": 56.6,
+      "matched_skills": [
+        "Python",
+        "Sql",
+        "Spark"
+      ],
+      "all_candidate_skills": [
+        "Python",
+        "Sql",
+        "Docker",
+        "Aws",
+        "Gcp",
+        "Spark",
+        "Ci/Cd"
+      ],
+      "relevant_excerpts": [
+        "EDUCATION\nM.Tech in Computer Science\nCarnegie Mellon University | 2016",
+        "Arjun Bose\narjun.bose65@email.com | +91 7725990623 | Bangalore | linkedin.com/in/arjunbose | github.com/arjun94\nPROFESSIONAL SUMMARY\nResults-driven ETL Developer with 8 years of experience specializin"
+      ],
+      "sections_matched": [
+        "education",
+        "general"
+      ],
+      "experience_years": 8,
+      "education": "M.Tech in Computer Science",
+      "reasoning": "Moderate semantic match to job description | Partial skill match: Python, Sql, Spark | Meets experience requirement (8 yrs \u2265 5 yrs)",
+      "_debug": {
+        "semantic_score": 0.6627,
+        "bm25_score": 0.4601,
+        "hybrid_score": 0.602,
+        "skill_coverage": 0.3,
+        "exp_bonus": 1.0
+      }
+    },
+    {
+      "candidate_name": "Jennifer Verma",
+      "resume_path": "/home/claude/rag_profile_matching/resumes/jennifer_verma_005.pdf",
+      "match_score": 54.1,
+      "matched_skills": [],
+      "all_candidate_skills": [
+        "Java",
+        "Kotlin",
+        "Swift",
+        "React",
+        "Flutter",
+        "React Native",
+        "Firebase",
+        "Scrum"
+      ],
+      "relevant_excerpts": [
+        "EDUCATION\nB.Tech in Data Science\nGeorgia Tech | 2013"
+      ],
+      "sections_matched": [
+        "education"
+      ],
+      "experience_years": 10,
+      "education": "jennifer.verma10@email.com | +91 8452082132 | Mumbai | linkedin.com/in/jenniferverma | github.com/jennifer16",
+      "reasoning": "Strong semantic relevance to job description | Meets experience requirement (10 yrs \u2265 5 yrs)",
+      "_debug": {
+        "semantic_score": 0.7085,
+        "bm25_score": 0.6087,
+        "hybrid_score": 0.6786,
+        "skill_coverage": 0.0,
+        "exp_bonus": 1.0
+      }
+    },
+    {
+      "candidate_name": "Riya Bose",
+      "resume_path": "/home/claude/rag_profile_matching/resumes/riya_bose_028.pdf",
+      "match_score": 49.0,
+      "matched_skills": [
+        "Nlp",
+        "Pytorch"
+      ],
+      "all_candidate_skills": [
+        "Java",
+        "Kubernetes",
+        "Azure",
+        "Nlp",
+        "Pytorch",
+        "Flutter",
+        "Android",
+        "Ios",
+        "Firebase"
+      ],
+      "relevant_excerpts": [
+        "EDUCATION\nM.Tech in Software Engineering\nIIT Delhi | 2015"
+      ],
+      "sections_matched": [
+        "education"
+      ],
+      "experience_years": 7,
+      "education": "M.Tech in Software Engineering",
+      "reasoning": "Moderate semantic match to job description | Partial skill match: Nlp, Pytorch | Meets experience requirement (7 yrs \u2265 5 yrs)",
+      "_debug": {
+        "semantic_score": 0.5796,
+        "bm25_score": 0.3933,
+        "hybrid_score": 0.5237,
+        "skill_coverage": 0.2,
+        "exp_bonus": 1.0
+      }
+    },
+    {
+      "candidate_name": "Ananya Johnson",
+      "resume_path": "/home/claude/rag_profile_matching/resumes/ananya_johnson_024.pdf",
+      "match_score": 47.0,
+      "matched_skills": [
+        "Sql"
+      ],
+      "all_candidate_skills": [
+        "Sql",
+        "Kubernetes",
+        "Aws",
+        "Airflow",
+        "Dbt",
+        "Penetration Testing"
+      ],
+      "relevant_excerpts": [
+        "ETL Developer \u2014 OYO\n2014\u20132016\n(cid:127) Led development of ML pipelines improving accuracy by 23%.\n(cid:127) Collaborated with cross-functional teams to deliver data models on time.\n(cid:127) Mentored",
+        "WORK EXPERIENCE\nETL Developer \u2014 Freshworks\n2021\u20132024\n(cid:127) Led development of dashboards improving throughput by 57%.\n(cid:127) Collaborated with cross-functional teams to deliver data models on t"
+      ],
+      "sections_matched": [
+        "work experience"
+      ],
+      "experience_years": 7,
+      "education": "B.E. in Electronics",
+      "reasoning": "Moderate semantic match to job description | Partial skill match: Sql | Meets experience requirement (7 yrs \u2265 5 yrs) | Relevant work experience section found",
+      "_debug": {
+        "semantic_score": 0.5919,
+        "bm25_score": 0.3888,
+        "hybrid_score": 0.5309,
+        "skill_coverage": 0.1,
+        "exp_bonus": 1.0
+      }
+    },
+    {
+      "candidate_name": "Arjun Garcia",
+      "resume_path": "/home/claude/rag_profile_matching/resumes/arjun_garcia_018.pdf",
+      "match_score": 46.8,
+      "matched_skills": [
+        "Python",
+        "Sql"
+      ],
+      "all_candidate_skills": [
+        "Python",
+        "Sql",
+        "Terraform",
+        "Ansible",
+        "Jenkins",
+        "Linux",
+        "Bash",
+        "Aws",
+        "Azure",
+        "Devops"
+      ],
+      "relevant_excerpts": [
+        "Arjun Garcia\narjun.garcia83@email.com | +91 7129150492 | Noida | linkedin.com/in/arjungarcia | github.com/arjun14\nPROFESSIONAL SUMMARY\nResults-driven DevOps Engineer with 9 years of experience special"
+      ],
+      "sections_matched": [
+        "general"
+      ],
+      "experience_years": 9,
+      "education": "B.Sc in Software Engineering",
+      "reasoning": "Moderate semantic match to job description | Partial skill match: Python, Sql | Meets experience requirement (9 yrs \u2265 5 yrs)",
+      "_debug": {
+        "semantic_score": 0.5785,
+        "bm25_score": 0.2823,
+        "hybrid_score": 0.4897,
+        "skill_coverage": 0.2,
+        "exp_bonus": 1.0
+      }
+    }
+  ],
+  "retrieval_latency_s": 0.033,
+  "total_candidates_in_db": 307
+}

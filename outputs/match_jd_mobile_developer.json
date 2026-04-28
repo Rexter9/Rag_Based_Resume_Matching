@@ -1,0 +1,234 @@
+{
+  "job_description": "Job Title: Senior Mobile App Developer (Flutter)\nCompany: Fintech Innovations Ltd\nLocation: Mumbai, India (Hybrid)\n\nAbout the Role:\nBuild world-class mobile applications for our banking and payments platform,\nserving millions of users across Android and iOS.\n\nResponsibilities:\n- Develop cross-platform mobile apps using Flutter and Dart\n- Integrate REST APIs and Firebase services\n- Ensure app performance and security best practices\n- Collaborate with UX designers and backend teams\n\nMust-Have Requ...",
+  "requirements": {
+    "min_experience": 0,
+    "required_skills": [
+      "React",
+      "Flutter",
+      "React Native",
+      "Android",
+      "Ios",
+      "Firebase"
+    ]
+  },
+  "top_matches": [
+    {
+      "candidate_name": "Divya Brown",
+      "resume_path": "C:\\Users\\hp\\OneDrive\\Desktop\\rag_profile_matching\\resumes\\divya_brown_011.pdf",
+      "match_score": 87.8,
+      "matched_skills": [
+        "React",
+        "Flutter",
+        "React Native",
+        "Android",
+        "Ios",
+        "Firebase"
+      ],
+      "all_candidate_skills": [
+        "Kotlin",
+        "Swift",
+        "React",
+        "Flutter",
+        "React Native",
+        "Android",
+        "Ios",
+        "Firebase",
+        "Cryptography"
+      ],
+      "relevant_excerpts": [
+        "TECHNICAL SKILLS\nCore Skills: React Native | SQLite | Dart | iOS | Flutter | Firebase | REST APIs | Play Store | Kotlin | Swift | Cryptography |\nIAM | Metasploit",
+        "Divya Brown\ndivya.brown6@email.com | +91 8137779827 | Kolkata | linkedin.com/in/divyabrown | github.com/divya94\nPROFESSIONAL SUMMARY\nResults-driven Android Developer with 5 years of experience special",
+        "PROJECTS\nStock Predictor\nBuilt using IAM, REST APIs, Play Store. Achieved 93% accuracy / 68% performance gain.\nE-Commerce Platform\nBuilt using iOS, IAM, Play Store. Achieved 95% accuracy / 65% perform"
+      ],
+      "sections_matched": [
+        "general",
+        "projects",
+        "technical skills",
+        "work experience"
+      ],
+      "experience_years": 5,
+      "education": "MBA in Information Technology",
+      "reasoning": "Strong semantic relevance to job description | Covers 6/6 required skills | Relevant work experience section found",
+      "_debug": {
+        "semantic_score": 0.7547,
+        "bm25_score": 0.9479,
+        "hybrid_score": 0.8126,
+        "skill_coverage": 1.0,
+        "exp_bonus": 1.0
+      }
+    },
+    {
+      "candidate_name": "Nikhil Joshi",
+      "resume_path": "C:\\Users\\hp\\OneDrive\\Desktop\\rag_profile_matching\\resumes\\nikhil_joshi_003.pdf",
+      "match_score": 84.9,
+      "matched_skills": [
+        "React",
+        "Flutter",
+        "React Native",
+        "Android",
+        "Ios"
+      ],
+      "all_candidate_skills": [
+        "Java",
+        "Kotlin",
+        "React",
+        "Aws",
+        "Tensorflow",
+        "Kafka",
+        "Flutter",
+        "React Native",
+        "Android",
+        "Ios"
+      ],
+      "relevant_excerpts": [
+        "TECHNICAL SKILLS\nCore Skills: UI/UX | iOS | REST APIs | Flutter | React Native | App Store | Android | Kotlin | Java | Dart | Kafka | Flink | AWS",
+        "PROJECTS\nIoT Dashboard\nBuilt using Kotlin, iOS, Flutter. Achieved 88% accuracy / 24% performance gain.\nRAG Chatbot\nBuilt using App Store, UI/UX, Dart. Achieved 93% accuracy / 34% performance gain.",
+        "WORK EXPERIENCE\nFlutter Dev \u2014 TCS\n2023\u20132024\n(cid:127) Led development of mobile features improving accuracy by 31%.\n(cid:127) Collaborated with cross-functional teams to deliver security patches on ti"
+      ],
+      "sections_matched": [
+        "general",
+        "projects",
+        "technical skills",
+        "work experience"
+      ],
+      "experience_years": 0,
+      "education": "B.E. in Software Engineering",
+      "reasoning": "Strong semantic relevance to job description | Covers 5/6 required skills | Relevant work experience section found",
+      "_debug": {
+        "semantic_score": 0.7587,
+        "bm25_score": 1.0,
+        "hybrid_score": 0.8311,
+        "skill_coverage": 0.8333,
+        "exp_bonus": 1.0
+      }
+    },
+    {
+      "candidate_name": "Riya Gupta",
+      "resume_path": "C:\\Users\\hp\\OneDrive\\Desktop\\rag_profile_matching\\resumes\\riya_gupta_029.pdf",
+      "match_score": 84.9,
+      "matched_skills": [
+        "React",
+        "Flutter",
+        "React Native",
+        "Android",
+        "Ios",
+        "Firebase"
+      ],
+      "all_candidate_skills": [
+        "Kotlin",
+        "Swift",
+        "React",
+        "Jenkins",
+        "Flutter",
+        "React Native",
+        "Android",
+        "Ios",
+        "Firebase"
+      ],
+      "relevant_excerpts": [
+        "TECHNICAL SKILLS\nCore Skills: Kotlin | React Native | Play Store | Swift | Xcode | REST APIs | Flutter | iOS | Android | Firebase | Grafana |\nGitOps | Jenkins",
+        "Riya Gupta\nriya.gupta92@email.com | +91 9325093584 | Delhi | linkedin.com/in/riyagupta | github.com/riya56\nPROFESSIONAL SUMMARY\nResults-driven Android Developer with 8 years of experience specializing"
+      ],
+      "sections_matched": [
+        "general",
+        "technical skills"
+      ],
+      "experience_years": 8,
+      "education": "B.E. in Electronics",
+      "reasoning": "Strong semantic relevance to job description | Covers 6/6 required skills",
+      "_debug": {
+        "semantic_score": 0.7306,
+        "bm25_score": 0.8548,
+        "hybrid_score": 0.7678,
+        "skill_coverage": 1.0,
+        "exp_bonus": 1.0
+      }
+    },
+    {
+      "candidate_name": "Jennifer Verma",
+      "resume_path": "C:\\Users\\hp\\OneDrive\\Desktop\\rag_profile_matching\\resumes\\jennifer_verma_005.pdf",
+      "match_score": 78.4,
+      "matched_skills": [
+        "React",
+        "Flutter",
+        "React Native",
+        "Firebase"
+      ],
+      "all_candidate_skills": [
+        "Java",
+        "Kotlin",
+        "Swift",
+        "React",
+        "Flutter",
+        "React Native",
+        "Firebase",
+        "Scrum"
+      ],
+      "relevant_excerpts": [
+        "TECHNICAL SKILLS\nCore Skills: SQLite | App Store | Flutter | React Native | Kotlin | Swift | Firebase | REST APIs | Dart | Java | A/B Testing |\nProduct Roadmap | Scrum",
+        "Jennifer Verma\njennifer.verma10@email.com | +91 8452082132 | Mumbai | linkedin.com/in/jenniferverma | github.com/jennifer16\nPROFESSIONAL SUMMARY\nResults-driven Flutter Dev with 10 years of experience ",
+        "PROJECTS\nChat App\nBuilt using REST APIs, Swift, App Store. Achieved 85% accuracy / 49% performance gain.\nFraud Detection System\nBuilt using Java, Scrum, App Store. Achieved 86% accuracy / 54% performa"
+      ],
+      "sections_matched": [
+        "general",
+        "projects",
+        "technical skills",
+        "work experience"
+      ],
+      "experience_years": 10,
+      "education": "jennifer.verma10@email.com | +91 8452082132 | Mumbai | linkedin.com/in/jenniferverma | github.com/jennifer16",
+      "reasoning": "Strong semantic relevance to job description | Covers 4/6 required skills | Relevant work experience section found",
+      "_debug": {
+        "semantic_score": 0.7336,
+        "bm25_score": 0.9406,
+        "hybrid_score": 0.7957,
+        "skill_coverage": 0.6667,
+        "exp_bonus": 1.0
+      }
+    },
+    {
+      "candidate_name": "Riya Bose",
+      "resume_path": "C:\\Users\\hp\\OneDrive\\Desktop\\rag_profile_matching\\resumes\\riya_bose_028.pdf",
+      "match_score": 76.3,
+      "matched_skills": [
+        "Flutter",
+        "Android",
+        "Ios",
+        "Firebase"
+      ],
+      "all_candidate_skills": [
+        "Java",
+        "Kubernetes",
+        "Azure",
+        "Nlp",
+        "Pytorch",
+        "Flutter",
+        "Android",
+        "Ios",
+        "Firebase"
+      ],
+      "relevant_excerpts": [
+        "TECHNICAL SKILLS\nCore Skills: iOS | REST APIs | Flutter | Java | Play Store | UI/UX | Firebase | Android | Dart | Xcode | NLP | Statistics |\nPyTorch",
+        "Riya Bose\nriya.bose78@email.com | +91 9351665851 | Delhi | linkedin.com/in/riyabose | github.com/riya98\nPROFESSIONAL SUMMARY\nResults-driven Mobile Developer with 7 years of experience specializing in ",
+        "PROJECTS\nIoT Dashboard\nBuilt using Statistics, Android, REST APIs. Achieved 97% accuracy / 63% performance gain.\nChat App\nBuilt using UI/UX, NLP, PyTorch. Achieved 96% accuracy / 24% performance gain."
+      ],
+      "sections_matched": [
+        "general",
+        "projects",
+        "technical skills"
+      ],
+      "experience_years": 7,
+      "education": "M.Tech in Software Engineering",
+      "reasoning": "Strong semantic relevance to job description | Covers 4/6 required skills",
+      "_debug": {
+        "semantic_score": 0.7159,
+        "bm25_score": 0.8735,
+        "hybrid_score": 0.7632,
+        "skill_coverage": 0.6667,
+        "exp_bonus": 1.0
+      }
+    }
+  ],
+  "retrieval_latency_s": 0.037,
+  "total_candidates_in_db": 307
+}

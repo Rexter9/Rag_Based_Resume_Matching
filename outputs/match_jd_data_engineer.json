@@ -1,0 +1,205 @@
+{
+  "job_description": "Job Title: Senior Data Engineer\nCompany: DataFlow Analytics\nLocation: Bangalore, India (Remote-first)\n\nAbout the Role:\nDesign and build robust data pipelines that power our analytics and ML platform.\nYou'll work with petabyte-scale data across cloud data warehouses.\n\nResponsibilities:\n- Build and maintain ETL/ELT pipelines using Apache Spark and Airflow\n- Design data models for Snowflake and BigQuery\n- Collaborate with data scientists to productionize ML models\n- Implement data quality checks an...",
+  "requirements": {
+    "min_experience": 0,
+    "required_skills": [
+      "Python",
+      "Sql",
+      "Spark",
+      "Kafka",
+      "Airflow",
+      "Dbt",
+      "Mlops"
+    ]
+  },
+  "top_matches": [
+    {
+      "candidate_name": "Arjun Bose",
+      "resume_path": "C:\\Users\\hp\\OneDrive\\Desktop\\rag_profile_matching\\resumes\\arjun_bose_020.pdf",
+      "match_score": 75.3,
+      "matched_skills": [
+        "Python",
+        "Sql",
+        "Spark"
+      ],
+      "all_candidate_skills": [
+        "Python",
+        "Sql",
+        "Docker",
+        "Aws",
+        "Gcp",
+        "Spark",
+        "Ci/Cd"
+      ],
+      "relevant_excerpts": [
+        "TECHNICAL SKILLS\nCore Skills: Snowflake | Python | Data Modeling | Apache Spark | AWS | Delta Lake | Redshift | SQL | BigQuery | GCP |\nDocker | Python | JUnit",
+        "Arjun Bose\narjun.bose65@email.com | +91 7725990623 | Bangalore | linkedin.com/in/arjunbose | github.com/arjun94\nPROFESSIONAL SUMMARY\nResults-driven ETL Developer with 8 years of experience specializin",
+        "PROJECTS\nRecommendation Engine\nBuilt using Python, Snowflake, AWS. Achieved 94% accuracy / 39% performance gain.\nCI/CD Pipeline\nBuilt using Delta Lake, Python, GCP. Achieved 93% accuracy / 33% perform"
+      ],
+      "sections_matched": [
+        "general",
+        "projects",
+        "technical skills"
+      ],
+      "experience_years": 8,
+      "education": "M.Tech in Computer Science",
+      "reasoning": "Strong semantic relevance to job description | Partial skill match: Python, Sql, Spark",
+      "_debug": {
+        "semantic_score": 0.7703,
+        "bm25_score": 1.0,
+        "hybrid_score": 0.8392,
+        "skill_coverage": 0.4286,
+        "exp_bonus": 1.0
+      }
+    },
+    {
+      "candidate_name": "Ananya Johnson",
+      "resume_path": "C:\\Users\\hp\\OneDrive\\Desktop\\rag_profile_matching\\resumes\\ananya_johnson_024.pdf",
+      "match_score": 69.9,
+      "matched_skills": [
+        "Sql",
+        "Airflow",
+        "Dbt"
+      ],
+      "all_candidate_skills": [
+        "Sql",
+        "Kubernetes",
+        "Aws",
+        "Airflow",
+        "Dbt",
+        "Penetration Testing"
+      ],
+      "relevant_excerpts": [
+        "TECHNICAL SKILLS\nCore Skills: SQL | Flink | ETL | Airflow | BigQuery | Data Modeling | Snowflake | Redshift | dbt | AWS | ISO 27001 |\nPenetration Testing | Firewalls",
+        "ETL Developer \u2014 OYO\n2014\u20132016\n(cid:127) Led development of ML pipelines improving accuracy by 23%.\n(cid:127) Collaborated with cross-functional teams to deliver data models on time.\n(cid:127) Mentored",
+        "WORK EXPERIENCE\nETL Developer \u2014 Freshworks\n2021\u20132024\n(cid:127) Led development of dashboards improving throughput by 57%.\n(cid:127) Collaborated with cross-functional teams to deliver data models on t"
+      ],
+      "sections_matched": [
+        "general",
+        "technical skills",
+        "work experience"
+      ],
+      "experience_years": 7,
+      "education": "B.E. in Electronics",
+      "reasoning": "Moderate semantic match to job description | Partial skill match: Sql, Airflow, Dbt | Relevant work experience section found",
+      "_debug": {
+        "semantic_score": 0.6958,
+        "bm25_score": 0.9007,
+        "hybrid_score": 0.7573,
+        "skill_coverage": 0.4286,
+        "exp_bonus": 1.0
+      }
+    },
+    {
+      "candidate_name": "David Bose",
+      "resume_path": "C:\\Users\\hp\\OneDrive\\Desktop\\rag_profile_matching\\resumes\\david_bose_016.pdf",
+      "match_score": 69.6,
+      "matched_skills": [
+        "Python",
+        "Spark",
+        "Dbt"
+      ],
+      "all_candidate_skills": [
+        "Python",
+        "Go",
+        "Aws",
+        "Gcp",
+        "Spark",
+        "Dbt",
+        "Scrum"
+      ],
+      "relevant_excerpts": [
+        "TECHNICAL SKILLS\nCore Skills: dbt | Delta Lake | GCP | Redshift | Apache Spark | BigQuery | Python | AWS | Flink | ETL | Customer Research\n| Go-to-Market Strategy | Scrum",
+        "David Bose\ndavid.bose42@email.com | +91 9849534727 | Hyderabad | linkedin.com/in/davidbose | github.com/david83\nPROFESSIONAL SUMMARY\nResults-driven Analytics Engineer with 6 years of experience specia",
+        "EDUCATION\nB.Tech in Information Technology\nIIIT Hyderabad | 2016"
+      ],
+      "sections_matched": [
+        "education",
+        "general",
+        "technical skills",
+        "work experience"
+      ],
+      "experience_years": 6,
+      "education": "B.Tech in Information Technology",
+      "reasoning": "Strong semantic relevance to job description | Partial skill match: Python, Spark, Dbt | Relevant work experience section found",
+      "_debug": {
+        "semantic_score": 0.7524,
+        "bm25_score": 0.7506,
+        "hybrid_score": 0.7518,
+        "skill_coverage": 0.4286,
+        "exp_bonus": 1.0
+      }
+    },
+    {
+      "candidate_name": "Aditya Reddy",
+      "resume_path": "C:\\Users\\hp\\OneDrive\\Desktop\\rag_profile_matching\\resumes\\aditya_reddy_022.pdf",
+      "match_score": 51.5,
+      "matched_skills": [
+        "Python",
+        "Sql"
+      ],
+      "all_candidate_skills": [
+        "Python",
+        "Sql",
+        "Docker",
+        "Kubernetes",
+        "Jenkins",
+        "Aws",
+        "Gcp",
+        "Machine Learning",
+        "Scrum",
+        "Devops"
+      ],
+      "relevant_excerpts": [
+        "WORK EXPERIENCE\nDevOps Engineer \u2014 Swiggy\n2022\u20132024\n(cid:127) Led development of APIs improving latency by 35%.\n(cid:127) Collaborated with cross-functional teams to deliver data models on time.\n(cid:1"
+      ],
+      "sections_matched": [
+        "work experience"
+      ],
+      "experience_years": 2,
+      "education": "MBA in Mathematics",
+      "reasoning": "Moderate semantic match to job description | Partial skill match: Python, Sql | Relevant work experience section found",
+      "_debug": {
+        "semantic_score": 0.6005,
+        "bm25_score": 0.3597,
+        "hybrid_score": 0.5282,
+        "skill_coverage": 0.2857,
+        "exp_bonus": 1.0
+      }
+    },
+    {
+      "candidate_name": "Jennifer Verma",
+      "resume_path": "C:\\Users\\hp\\OneDrive\\Desktop\\rag_profile_matching\\resumes\\jennifer_verma_005.pdf",
+      "match_score": 50.1,
+      "matched_skills": [],
+      "all_candidate_skills": [
+        "Java",
+        "Kotlin",
+        "Swift",
+        "React",
+        "Flutter",
+        "React Native",
+        "Firebase",
+        "Scrum"
+      ],
+      "relevant_excerpts": [
+        "EDUCATION\nB.Tech in Data Science\nGeorgia Tech | 2013"
+      ],
+      "sections_matched": [
+        "education"
+      ],
+      "experience_years": 10,
+      "education": "jennifer.verma10@email.com | +91 8452082132 | Mumbai | linkedin.com/in/jenniferverma | github.com/jennifer16",
+      "reasoning": "Moderate semantic match to job description",
+      "_debug": {
+        "semantic_score": 0.6779,
+        "bm25_score": 0.4741,
+        "hybrid_score": 0.6168,
+        "skill_coverage": 0.0,
+        "exp_bonus": 1.0
+      }
+    }
+  ],
+  "retrieval_latency_s": 0.038,
+  "total_candidates_in_db": 307
+}

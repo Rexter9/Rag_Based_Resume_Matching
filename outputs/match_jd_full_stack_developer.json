@@ -1,0 +1,226 @@
+{
+  "job_description": "Job Title: Full Stack Developer\nCompany: StartupHub Technologies\nLocation: Pune, India (On-site)\n\nAbout the Role:\nJoin our fast-growing product team building next-generation SaaS applications\nusing modern web technologies.\n\nResponsibilities:\n- Build responsive frontend UIs using React and TypeScript\n- Design and maintain RESTful APIs with Node.js and Express\n- Manage cloud infrastructure on AWS\n- Participate in code reviews and architectural decisions\n\nMust-Have Requirements:\n- 3+ years of exper...",
+  "requirements": {
+    "min_experience": 3,
+    "required_skills": [
+      "Javascript",
+      "Typescript",
+      "React",
+      "Node.Js",
+      "Express",
+      "Postgresql",
+      "Mongodb",
+      "Docker",
+      "Kubernetes",
+      "Git",
+      "Aws",
+      "Ci/Cd"
+    ]
+  },
+  "top_matches": [
+    {
+      "candidate_name": "Priya Nair",
+      "resume_path": "C:\\Users\\hp\\OneDrive\\Desktop\\rag_profile_matching\\resumes\\priya_nair_001.pdf",
+      "match_score": 72.8,
+      "matched_skills": [
+        "Javascript",
+        "Typescript",
+        "React",
+        "Docker",
+        "Git"
+      ],
+      "all_candidate_skills": [
+        "Javascript",
+        "Typescript",
+        "React",
+        "Angular",
+        "Docker",
+        "Git",
+        "Azure",
+        "Scikit-Learn",
+        "Scrum"
+      ],
+      "relevant_excerpts": [
+        "TECHNICAL SKILLS\nCore Skills: Redux | React | Docker | TypeScript | JavaScript | Git | Angular | Tailwind CSS | CSS | REST APIs | Hadoop |\nScikit-learn | Computer Vision",
+        "Full Stack Developer \u2014 Freshworks\n2016\u20132017\n(cid:127) Led development of dashboards improving latency by 29%.\n(cid:127) Collaborated with cross-functional teams to deliver product features on time.\n(c",
+        "WORK EXPERIENCE\nFull Stack Developer \u2014 OYO\n2023\u20132024\n(cid:127) Led development of APIs improving throughput by 32%.\n(cid:127) Collaborated with cross-functional teams to deliver data models on time.\n("
+      ],
+      "sections_matched": [
+        "general",
+        "technical skills",
+        "work experience"
+      ],
+      "experience_years": 11,
+      "education": "priya.nair32@email.com | +91 7731428289 | Mumbai | linkedin.com/in/priyanair | github.com/priya96",
+      "reasoning": "Strong semantic relevance to job description | Partial skill match: Javascript, Typescript, React | Meets experience requirement (11 yrs \u2265 3 yrs) | Relevant work experience section found",
+      "_debug": {
+        "semantic_score": 0.7228,
+        "bm25_score": 1.0,
+        "hybrid_score": 0.806,
+        "skill_coverage": 0.4167,
+        "exp_bonus": 1.0
+      }
+    },
+    {
+      "candidate_name": "David Brown",
+      "resume_path": "C:\\Users\\hp\\OneDrive\\Desktop\\rag_profile_matching\\resumes\\david_brown_008.pdf",
+      "match_score": 71.9,
+      "matched_skills": [
+        "React",
+        "Node.Js",
+        "Express",
+        "Mongodb",
+        "Docker",
+        "Kubernetes",
+        "Git"
+      ],
+      "all_candidate_skills": [
+        "React",
+        "Node.Js",
+        "Express",
+        "Mongodb",
+        "Docker",
+        "Kubernetes",
+        "Git",
+        "Agile"
+      ],
+      "relevant_excerpts": [
+        "TECHNICAL SKILLS\nCore Skills: Redux | Express | MongoDB | Docker | React | GraphQL | Node.js | REST APIs | Git | Kubernetes | Agile | KPIs\n| Stakeholder Management",
+        "Full Stack Developer \u2014 OYO\n2014\u20132015\n(cid:127) Led development of dashboards improving accuracy by 27%.\n(cid:127) Collaborated with cross-functional teams to deliver data models on time.\n(cid:127) Men",
+        "David Brown\ndavid.brown25@email.com | +91 7834615817 | Kolkata | linkedin.com/in/davidbrown | github.com/david10\nPROFESSIONAL SUMMARY\nResults-driven Web Developer with 8 years of experience specializi"
+      ],
+      "sections_matched": [
+        "general",
+        "technical skills",
+        "work experience"
+      ],
+      "experience_years": 8,
+      "education": "B.Sc in Mathematics",
+      "reasoning": "Moderate semantic match to job description | Partial skill match: React, Node.Js, Express | Meets experience requirement (8 yrs \u2265 3 yrs) | Relevant work experience section found",
+      "_debug": {
+        "semantic_score": 0.6664,
+        "bm25_score": 0.8695,
+        "hybrid_score": 0.7273,
+        "skill_coverage": 0.5833,
+        "exp_bonus": 1.0
+      }
+    },
+    {
+      "candidate_name": "Ashley Verma",
+      "resume_path": "C:\\Users\\hp\\OneDrive\\Desktop\\rag_profile_matching\\resumes\\ashley_verma_009.pdf",
+      "match_score": 61.5,
+      "matched_skills": [
+        "Node.Js",
+        "Mongodb",
+        "Docker",
+        "Kubernetes",
+        "Aws",
+        "Ci/Cd"
+      ],
+      "all_candidate_skills": [
+        "Angular",
+        "Vue",
+        "Node.Js",
+        "Mongodb",
+        "Docker",
+        "Kubernetes",
+        "Aws",
+        "Figma",
+        "Scrum",
+        "Ci/Cd"
+      ],
+      "relevant_excerpts": [
+        ":127) Led development of dashboards improving accuracy by 32%.\n(cid:127) Collaborated with cross-functional teams to deliver automation workflows on time.\n(cid:127) Mentored 3 junior engineers and con",
+        "TECHNICAL SKILLS\nCore Skills: HTML | Angular | Kubernetes | Vue.js | Redux | GraphQL | CSS | Docker | REST APIs | Node.js | PRDs | Data\nAnalysis | Figma"
+      ],
+      "sections_matched": [
+        "technical skills",
+        "work experience"
+      ],
+      "experience_years": 8,
+      "education": "MBA in Software Engineering",
+      "reasoning": "Moderate semantic match to job description | Partial skill match: Node.Js, Mongodb, Docker | Meets experience requirement (8 yrs \u2265 3 yrs) | Relevant work experience section found",
+      "_debug": {
+        "semantic_score": 0.6275,
+        "bm25_score": 0.5783,
+        "hybrid_score": 0.5995,
+        "skill_coverage": 0.5,
+        "exp_bonus": 1.0
+      }
+    },
+    {
+      "candidate_name": "Arjun Bose",
+      "resume_path": "C:\\Users\\hp\\OneDrive\\Desktop\\rag_profile_matching\\resumes\\arjun_bose_020.pdf",
+      "match_score": 52.4,
+      "matched_skills": [
+        "Docker",
+        "Aws",
+        "Ci/Cd"
+      ],
+      "all_candidate_skills": [
+        "Python",
+        "Sql",
+        "Docker",
+        "Aws",
+        "Gcp",
+        "Spark",
+        "Ci/Cd"
+      ],
+      "relevant_excerpts": [
+        "EDUCATION\nM.Tech in Computer Science\nCarnegie Mellon University | 2016"
+      ],
+      "sections_matched": [
+        "education"
+      ],
+      "experience_years": 8,
+      "education": "M.Tech in Computer Science",
+      "reasoning": "Moderate semantic match to job description | Partial skill match: Docker, Aws, Ci/Cd | Meets experience requirement (8 yrs \u2265 3 yrs)",
+      "_debug": {
+        "semantic_score": 0.639,
+        "bm25_score": 0.365,
+        "hybrid_score": 0.5568,
+        "skill_coverage": 0.25,
+        "exp_bonus": 1.0
+      }
+    },
+    {
+      "candidate_name": "Jennifer Verma",
+      "resume_path": "C:\\Users\\hp\\OneDrive\\Desktop\\rag_profile_matching\\resumes\\jennifer_verma_031.pdf",
+      "match_score": 50.7,
+      "matched_skills": [
+        "Mongodb",
+        "Kubernetes"
+      ],
+      "all_candidate_skills": [
+        "Python",
+        "Java",
+        "Fastapi",
+        "Mongodb",
+        "Redis",
+        "Kubernetes",
+        "Azure",
+        "Penetration Testing",
+        "Owasp",
+        "Cryptography"
+      ],
+      "relevant_excerpts": [
+        "EDUCATION\nM.Sc in Computer Science\nGeorgia Tech | 2019"
+      ],
+      "sections_matched": [
+        "education"
+      ],
+      "experience_years": 4,
+      "education": "M.Sc in Computer Science",
+      "reasoning": "Moderate semantic match to job description | Partial skill match: Mongodb, Kubernetes | Meets experience requirement (4 yrs \u2265 3 yrs)",
+      "_debug": {
+        "semantic_score": 0.6432,
+        "bm25_score": 0.3735,
+        "hybrid_score": 0.5622,
+        "skill_coverage": 0.1667,
+        "exp_bonus": 1.0
+      }
+    }
+  ],
+  "retrieval_latency_s": 0.067,
+  "total_candidates_in_db": 307
+}

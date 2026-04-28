@@ -1,0 +1,213 @@
+{
+  "job_description": "Job Title: Security Engineer (AppSec + CloudSec)\nCompany: SecureNet Technologies\nLocation: Bangalore, India (On-site)\n\nAbout the Role:\nJoin our security team to protect cloud infrastructure and applications\nhandling sensitive financial data for 10M+ users.\n\nResponsibilities:\n- Conduct penetration testing and vulnerability assessments\n- Implement SIEM solutions and incident response procedures\n- Perform security code reviews and threat modeling\n- Ensure compliance with ISO 27001 and SOC 2\n\nMust-H...",
+  "requirements": {
+    "min_experience": 0,
+    "required_skills": [
+      "Python",
+      "Bash",
+      "Aws",
+      "Gcp",
+      "Penetration Testing",
+      "Owasp",
+      "Siem",
+      "Cryptography"
+    ]
+  },
+  "top_matches": [
+    {
+      "candidate_name": "Priya Smith",
+      "resume_path": "C:\\Users\\hp\\OneDrive\\Desktop\\rag_profile_matching\\resumes\\priya_smith_030.pdf",
+      "match_score": 76.3,
+      "matched_skills": [
+        "Python",
+        "Penetration Testing",
+        "Owasp",
+        "Cryptography"
+      ],
+      "all_candidate_skills": [
+        "Python",
+        "Docker",
+        "Kubernetes",
+        "Azure",
+        "Penetration Testing",
+        "Owasp",
+        "Cryptography"
+      ],
+      "relevant_excerpts": [
+        "TECHNICAL SKILLS\nCore Skills: Firewalls | Cryptography | SOC | Wireshark | Python | Metasploit | Network Security | Penetration Testing |\nOWASP | Incident Response | Kubernetes | Docker | Microservice",
+        "Priya Smith\npriya.smith81@email.com | +91 8787747967 | Pune | linkedin.com/in/priyasmith | github.com/priya71\nPROFESSIONAL SUMMARY\nResults-driven SOC Analyst with 3 years of experience specializing in",
+        "PROJECTS\nKubernetes Operator\nBuilt using Wireshark, SOC, Penetration Testing. Achieved 93% accuracy / 49% performance gain.\nRecommendation Engine\nBuilt using Penetration Testing, Python, Microservices"
+      ],
+      "sections_matched": [
+        "general",
+        "projects",
+        "technical skills"
+      ],
+      "experience_years": 3,
+      "education": "M.Tech in Electronics",
+      "reasoning": "Strong semantic relevance to job description | Partial skill match: Python, Penetration Testing, Owasp",
+      "_debug": {
+        "semantic_score": 0.7531,
+        "bm25_score": 1.0,
+        "hybrid_score": 0.8272,
+        "skill_coverage": 0.5,
+        "exp_bonus": 1.0
+      }
+    },
+    {
+      "candidate_name": "Meera Trivedi",
+      "resume_path": "C:\\Users\\hp\\OneDrive\\Desktop\\rag_profile_matching\\resumes\\meera_trivedi_019.pdf",
+      "match_score": 72.5,
+      "matched_skills": [
+        "Python",
+        "Bash",
+        "Penetration Testing",
+        "Cryptography"
+      ],
+      "all_candidate_skills": [
+        "Python",
+        "Kubernetes",
+        "Bash",
+        "Penetration Testing",
+        "Cryptography"
+      ],
+      "relevant_excerpts": [
+        "TECHNICAL SKILLS\nCore Skills: Penetration Testing | Vulnerability Assessment | Bash | Incident Response | Metasploit | SOC | IAM | Firewalls |\nCryptography | ISO 27001 | GitOps | Python | Kubernetes",
+        "Meera Trivedi\nmeera.trivedi84@email.com | +91 7324474139 | Ahmedabad | linkedin.com/in/meeratrivedi | github.com/meera62\nPROFESSIONAL SUMMARY\nResults-driven SOC Analyst with 4 years of experience spec",
+        "PROJECTS\nResume Parser\nBuilt using Metasploit, Penetration Testing, Bash. Achieved 96% accuracy / 46% performance gain.\nChat App\nBuilt using Cryptography, Vulnerability Assessment, Python. Achieved 92"
+      ],
+      "sections_matched": [
+        "certifications",
+        "general",
+        "projects",
+        "technical skills"
+      ],
+      "experience_years": 4,
+      "education": "B.Sc in Information Technology",
+      "reasoning": "Strong semantic relevance to job description | Partial skill match: Python, Bash, Penetration Testing",
+      "_debug": {
+        "semantic_score": 0.7525,
+        "bm25_score": 0.8108,
+        "hybrid_score": 0.77,
+        "skill_coverage": 0.5,
+        "exp_bonus": 1.0
+      }
+    },
+    {
+      "candidate_name": "Jessica Kapoor",
+      "resume_path": "C:\\Users\\hp\\OneDrive\\Desktop\\rag_profile_matching\\resumes\\jessica_kapoor_033.pdf",
+      "match_score": 70.1,
+      "matched_skills": [
+        "Python",
+        "Bash",
+        "Cryptography"
+      ],
+      "all_candidate_skills": [
+        "Python",
+        "Jenkins",
+        "Bash",
+        "Azure",
+        "Tensorflow",
+        "Cryptography",
+        "Ci/Cd"
+      ],
+      "relevant_excerpts": [
+        "TECHNICAL SKILLS\nCore Skills: Vulnerability Assessment | Network Security | Bash | Metasploit | SOC | Python | Cryptography | Incident\nResponse | IAM | ISO 27001 | GitOps | Azure | Jenkins",
+        "Jessica Kapoor\njessica.kapoor99@email.com | +91 9636529198 | Pune | linkedin.com/in/jessicakapoor | github.com/jessica15\nPROFESSIONAL SUMMARY\nResults-driven Penetration Tester with 4 years of experien"
+      ],
+      "sections_matched": [
+        "general",
+        "technical skills"
+      ],
+      "experience_years": 4,
+      "education": "M.S. in Information Technology",
+      "reasoning": "Strong semantic relevance to job description | Partial skill match: Python, Bash, Cryptography",
+      "_debug": {
+        "semantic_score": 0.7268,
+        "bm25_score": 0.9065,
+        "hybrid_score": 0.7807,
+        "skill_coverage": 0.375,
+        "exp_bonus": 1.0
+      }
+    },
+    {
+      "candidate_name": "Jennifer Verma",
+      "resume_path": "C:\\Users\\hp\\OneDrive\\Desktop\\rag_profile_matching\\resumes\\jennifer_verma_031.pdf",
+      "match_score": 68.0,
+      "matched_skills": [
+        "Python",
+        "Penetration Testing",
+        "Owasp",
+        "Cryptography"
+      ],
+      "all_candidate_skills": [
+        "Python",
+        "Java",
+        "Fastapi",
+        "Mongodb",
+        "Redis",
+        "Kubernetes",
+        "Azure",
+        "Penetration Testing",
+        "Owasp",
+        "Cryptography"
+      ],
+      "relevant_excerpts": [
+        "TECHNICAL SKILLS\nCore Skills: Metasploit | ISO 27001 | SOC | Firewalls | Cryptography | Python | OWASP | Penetration Testing | Wireshark |\nVulnerability Assessment | FastAPI | gRPC | Redis",
+        "Jennifer Verma\njennifer.verma28@email.com | +91 8911556254 | Bangalore | linkedin.com/in/jenniferverma | github.com/jennifer16\nPROFESSIONAL SUMMARY\nResults-driven Penetration Tester with 4 years of ex"
+      ],
+      "sections_matched": [
+        "general",
+        "technical skills"
+      ],
+      "experience_years": 4,
+      "education": "M.Sc in Computer Science",
+      "reasoning": "Strong semantic relevance to job description | Partial skill match: Python, Penetration Testing, Owasp",
+      "_debug": {
+        "semantic_score": 0.7022,
+        "bm25_score": 0.6936,
+        "hybrid_score": 0.6997,
+        "skill_coverage": 0.5,
+        "exp_bonus": 1.0
+      }
+    },
+    {
+      "candidate_name": "Rohan Bose",
+      "resume_path": "C:\\Users\\hp\\OneDrive\\Desktop\\rag_profile_matching\\resumes\\rohan_bose_015.pdf",
+      "match_score": 67.9,
+      "matched_skills": [
+        "Penetration Testing",
+        "Owasp",
+        "Cryptography"
+      ],
+      "all_candidate_skills": [
+        "Java",
+        "Kubernetes",
+        "Ios",
+        "Penetration Testing",
+        "Owasp",
+        "Cryptography"
+      ],
+      "relevant_excerpts": [
+        "TECHNICAL SKILLS\nCore Skills: Wireshark | IAM | OWASP | Penetration Testing | SOC | Firewalls | Metasploit | Cryptography | Vulnerability\nAssessment | Network Security | iOS | UI/UX | Xcode",
+        "Rohan Bose\nrohan.bose12@email.com | +91 8030643082 | Chennai | linkedin.com/in/rohanbose | github.com/rohan24\nPROFESSIONAL SUMMARY\nResults-driven Security Engineer with 12 years of experience speciali"
+      ],
+      "sections_matched": [
+        "general",
+        "technical skills"
+      ],
+      "experience_years": 12,
+      "education": "B.Com + MBA in Software Engineering",
+      "reasoning": "Moderate semantic match to job description | Partial skill match: Penetration Testing, Owasp, Cryptography",
+      "_debug": {
+        "semantic_score": 0.6982,
+        "bm25_score": 0.8602,
+        "hybrid_score": 0.7468,
+        "skill_coverage": 0.375,
+        "exp_bonus": 1.0
+      }
+    }
+  ],
+  "retrieval_latency_s": 0.157,
+  "total_candidates_in_db": 307
+}

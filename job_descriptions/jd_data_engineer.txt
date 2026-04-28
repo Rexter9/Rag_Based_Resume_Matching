@@ -1,0 +1,28 @@
+Job Title: Senior Data Engineer
+Company: DataFlow Analytics
+Location: Bangalore, India (Remote-first)
+
+About the Role:
+Design and build robust data pipelines that power our analytics and ML platform.
+You'll work with petabyte-scale data across cloud data warehouses.
+
+Responsibilities:
+- Build and maintain ETL/ELT pipelines using Apache Spark and Airflow
+- Design data models for Snowflake and BigQuery
+- Collaborate with data scientists to productionize ML models
+- Implement data quality checks and monitoring
+
+Must-Have Requirements:
+- 4+ years in Data Engineering
+- Strong expertise in Apache Spark and SQL
+- Experience with Airflow or similar orchestration tools
+- Proficiency with cloud data warehouses (Snowflake, BigQuery, or Redshift)
+- Python proficiency for pipeline development
+
+Nice to Have:
+- Experience with dbt and Delta Lake
+- Knowledge of streaming systems (Kafka, Flink)
+- Familiarity with MLOps
+
+Education:
+- B.Tech in CS, IT, or Mathematics

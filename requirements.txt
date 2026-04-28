@@ -1,0 +1,28 @@
+# ─── Vector DB & Embeddings ───────────────────────────────────────────────────
+chromadb==0.5.3
+sentence-transformers==3.0.1
+
+# ─── PDF & Document Processing ────────────────────────────────────────────────
+pdfplumber==0.11.0
+reportlab==4.2.2          # generate sample PDFs
+python-docx==1.1.2
+
+# ─── NLP & Text Processing ────────────────────────────────────────────────────
+spacy==3.7.5
+rank-bm25==0.2.2           # BM25 keyword search for hybrid retrieval
+nltk==3.8.1
+
+# ─── Data & Utilities ─────────────────────────────────────────────────────────
+numpy==1.26.4
+pandas==2.2.2
+tqdm==4.66.4
+python-dateutil==2.9.0
+colorama==0.4.6
+tabulate==0.9.0
+rich==13.7.1
+
+# ─── Jupyter Notebook ─────────────────────────────────────────────────────────
+jupyter==1.0.0
+ipykernel==6.29.5
+matplotlib==3.9.0
+seaborn==0.13.2

@@ -1,0 +1,27 @@
+Job Title: Senior Mobile App Developer (Flutter)
+Company: Fintech Innovations Ltd
+Location: Mumbai, India (Hybrid)
+
+About the Role:
+Build world-class mobile applications for our banking and payments platform,
+serving millions of users across Android and iOS.
+
+Responsibilities:
+- Develop cross-platform mobile apps using Flutter and Dart
+- Integrate REST APIs and Firebase services
+- Ensure app performance and security best practices
+- Collaborate with UX designers and backend teams
+
+Must-Have Requirements:
+- 3+ years of mobile development experience
+- Strong proficiency in Flutter / Dart
+- Experience publishing apps on Play Store and App Store
+- Knowledge of SQLite and local storage
+- Familiarity with REST APIs and Firebase
+
+Nice to Have:
+- Experience with React Native or native Android/iOS
+- Knowledge of mobile security (certificate pinning, biometrics)
+
+Education:
+- B.Tech in CS/IT or equivalent

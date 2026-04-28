@@ -1,0 +1,28 @@
+Job Title: Full Stack Developer
+Company: StartupHub Technologies
+Location: Pune, India (On-site)
+
+About the Role:
+Join our fast-growing product team building next-generation SaaS applications
+using modern web technologies.
+
+Responsibilities:
+- Build responsive frontend UIs using React and TypeScript
+- Design and maintain RESTful APIs with Node.js and Express
+- Manage cloud infrastructure on AWS
+- Participate in code reviews and architectural decisions
+
+Must-Have Requirements:
+- 3+ years of experience in full-stack development
+- Proficiency in JavaScript/TypeScript, React, and Node.js
+- Experience with PostgreSQL or MongoDB
+- Familiarity with Docker and Git
+- Understanding of REST APIs and GraphQL
+
+Nice to Have:
+- Experience with Next.js and Tailwind CSS
+- Knowledge of Kubernetes and CI/CD pipelines
+- Open source contributions
+
+Education:
+- B.Tech / B.E. in Computer Science or related field

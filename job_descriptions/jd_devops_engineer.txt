@@ -1,0 +1,28 @@
+Job Title: DevOps / Platform Engineer
+Company: CloudFirst Solutions
+Location: Hyderabad, India (Remote)
+
+About the Role:
+We need an experienced DevOps Engineer to automate our infrastructure,
+streamline CI/CD pipelines, and ensure high availability of our services.
+
+Responsibilities:
+- Design and maintain Kubernetes clusters and Helm charts
+- Build and optimize CI/CD pipelines using Jenkins and ArgoCD
+- Implement infrastructure as code using Terraform
+- Monitor systems with Prometheus and Grafana
+
+Must-Have Requirements:
+- 4+ years in DevOps / SRE / Platform Engineering
+- Strong expertise in Docker and Kubernetes
+- Hands-on with AWS or GCP
+- Proficiency in Bash scripting and Python
+- Experience with Terraform or Ansible
+
+Nice to Have:
+- GitOps experience with ArgoCD or Flux
+- Knowledge of service meshes (Istio)
+- Security tooling experience
+
+Education:
+- B.Tech / B.E. in Computer Science, IT, or equivalent

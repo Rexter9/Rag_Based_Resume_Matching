@@ -1,0 +1,27 @@
+Job Title: Product Manager — Growth
+Company: EdTech Scale-up
+Location: Delhi NCR, India
+
+About the Role:
+Lead the growth and monetization product strategy for our EdTech platform
+with 5M+ learners. Own the full product lifecycle from ideation to launch.
+
+Responsibilities:
+- Define product roadmap and OKRs aligned with business goals
+- Write detailed PRDs and user stories
+- Drive A/B testing and data-driven feature decisions
+- Work cross-functionally with engineering, design, and marketing
+
+Must-Have Requirements:
+- 4+ years of product management experience
+- Strong analytical skills with SQL proficiency
+- Experience with Agile/Scrum methodologies
+- Demonstrated ability to use JIRA and Figma
+- Experience with user research and stakeholder management
+
+Nice to Have:
+- Background in EdTech or consumer internet products
+- MBA or equivalent business degree
+
+Education:
+- B.Tech / MBA or equivalent
